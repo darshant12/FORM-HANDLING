@@ -1,0 +1,84 @@
+
+body {
+    font-family: "Poppins", Arial, sans-serif;  /* Fixed typo: 'front-family' → 'font-family' */
+    background: linear-gradient(135deg, #00f5a0, #00d9f5); /* Smooth modern gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.container {
+    background-color: #ffffff;
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    width: 500px;               /* More horizontal space */
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+
+.container h2 {
+    margin-bottom: 10px;
+    color: #0d0d0d;
+}
+
+.container h1 {
+    color: #00796b;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+
+input[type="email"], 
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="email"]:focus, 
+input[type="password"]:focus {
+    border-color: #00c6ff;
+    box-shadow: 0 0 6px rgba(0, 198, 255, 0.5);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #00796b, #00bfa5);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #00bfa5, #00796b);
+    transform: scale(1.03);
+}
+
+
+.container p {
+    font-size: 13px;
+    color: #666;
+    margin-top: 15px;
+}
